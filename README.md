@@ -7,7 +7,7 @@ I develop computational tools and analysis workflows to connect molecular measur
 Embedded in the **Metabolomics and Lipidomics Unit at Rocky Mountain Laboratories, NIAID, NIH**, in Hamilton, Montana.
 
 
-**Metabolomics & lipidomics**  **Transcriptomics** **Multiomics integration**  **Scientific software dev**
+**Bioinformatics ** * **Metabolomics & lipidomics** * **Transcriptomics** * **Multiomics integration** *  **Scientific software dev**
 
 ## Tools
 
